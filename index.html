@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joyson Balamurugan - Portfolio</title>
+    <meta name="description" content="Computer Science Engineer specializing in Cloud Solutions and Web Development">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">JB</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-container">
+                <div class="profile-image">
+                    <div class="profile-placeholder">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+            </div>
+            <h1 class="hero-title">JOYSON BALAMURUGAN</h1>
+            <p class="hero-subtitle">
+                <span class="typing-text"></span>
+                <span class="cursor">|</span>
+            </p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                <a href="#projects" class="btn btn-secondary">View Work</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <p>Scroll Down</p>
+        </div>
+        <canvas id="particles"></canvas>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">ABOUT ME</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-bio">
+                        I am a Computer Science Engineer graduating from Vellore Institute of Technology in 2025. 
+                        Passionate about building and creating innovative ideas to boost businesses, I specialize 
+                        in cloud solutions and web development. With experience as a Cyber Security Analyst at 
+                        Larsen & Toubro, I bring a security-first mindset to all my technological solutions.
+                    </p>
+                    <div class="education-timeline">
+                        <h3>Education</h3>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>B.Tech Computer Science Engineering</h4>
+                                <p class="institution">Vellore Institute of Technology, Vellore</p>
+                                <p class="year">2021 - 2025</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>High School</h4>
+                                <p class="institution">Vikaasa School, Madurai</p>
+                                <p class="year">Completed 2021</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="geometric-shape shape-1"></div>
+                    <div class="geometric-shape shape-2"></div>
+                    <div class="about-img-container">
+                        <i class="fas fa-code"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">SKILLS & EXPERTISE</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <h3>Cloud Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="tag">AWS</span>
+                        <span class="tag">EC2</span>
+                        <span class="tag">S3</span>
+                        <span class="tag">Lambda</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-skill="85"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Java</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">C</span>
+                        <span class="tag">Solidity</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-skill="90"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <div class="skill-tags">
+                        <span class="tag">HTML/CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-skill="88"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Security</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Cybersecurity</span>
+                        <span class="tag">Security Analysis</span>
+                        <span class="tag">Threat Detection</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-skill="75"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">EXPERIENCE</h2>
+            <div class="experience-timeline">
+                <div class="exp-item">
+                    <div class="exp-marker"></div>
+                    <div class="exp-content">
+                        <h3>Cyber Security Analyst</h3>
+                        <h4>Larsen & Toubro</h4>
+                        <p class="exp-date">September 2023 - November 2023</p>
+                        <p class="exp-description">
+                            Worked as a Cyber Security Analyst intern, focusing on threat detection, 
+                            vulnerability assessment, and security protocol implementation. Gained 
+                            hands-on experience with enterprise-level security systems and best practices.
+                        </p>
+                        <div class="exp-skills">
+                            <span class="skill-tag">Threat Analysis</span>
+                            <span class="skill-tag">Security Protocols</span>
+                            <span class="skill-tag">Risk Assessment</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">SERVICES</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Solutions</h3>
+                    <p>
+                        Comprehensive AWS cloud architecture design, deployment, and optimization. 
+                        Building scalable, secure, and cost-effective cloud infrastructure.
+                    </p>
+                    <ul class="service-features">
+                        <li>AWS Architecture Design</li>
+                        <li>Cloud Migration</li>
+                        <li>Performance Optimization</li>
+                        <li>Cost Management</li>
+                    </ul>
+                    <a href="#contact" class="service-btn">Get Started</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>
+                        Full-stack web development services creating modern, responsive, and 
+                        user-friendly web applications tailored to your business needs.
+                    </p>
+                    <ul class="service-features">
+                        <li>Responsive Design</li>
+                        <li>Full-Stack Development</li>
+                        <li>API Integration</li>
+                        <li>Performance Optimization</li>
+                    </ul>
+                    <a href="#contact" class="service-btn">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">FEATURED PROJECTS</h2>
+            <div class="projects-grid">
+                <div class="project-card featured">
+                    <div class="project-header">
+                        <h3>ML System for Student Personality and Performance Assessment</h3>
+                        <div class="project-icons">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-description">
+                            An ML-powered Student Personality Assessment and Academic Performance 
+                            Prediction System that uses machine learning to analyze student data, 
+                            including personality traits, academic history, and behavior. It generates 
+                            personalized learning recommendations and predicts academic outcomes.
+                        </p>
+                        <div class="project-features">
+                            <h4>Key Features:</h4>
+                            <ul>
+                                <li>Real-time data integration for continuous prediction refinement</li>
+                                <li>Random Forest and Neural Networks models for accurate predictions</li>
+                                <li>Personalized learning pathway recommendations</li>
+                                <li>Interactive web dashboard for students and educators</li>
+                                <li>Enhanced student engagement tracking</li>
+                            </ul>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Machine Learning</span>
+                            <span class="tech-tag">Neural Networks</span>
+                            <span class="tech-tag">Random Forest</span>
+                            <span class="tech-tag">Web Dashboard</span>
+                            <span class="tech-tag">Data Analytics</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <button class="project-btn">View Details</button>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Cloud-Based E-Commerce Platform</h3>
+                        <div class="project-icons">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-description">
+                            A scalable e-commerce platform built on AWS infrastructure with microservices 
+                            architecture. Features real-time inventory management, secure payment processing, 
+                            and automated deployment pipelines.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">AWS EC2</span>
+                            <span class="tech-tag">S3</span>
+                            <span class="tech-tag">Lambda</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <button class="project-btn">View Details</button>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Blockchain-Based Supply Chain System</h3>
+                        <div class="project-icons">
+                            <i class="fas fa-link"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-description">
+                            Smart contract-powered supply chain management system ensuring transparency 
+                            and traceability. Built with Solidity on Ethereum blockchain with web3 
+                            integration for seamless user interaction.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Solidity</span>
+                            <span class="tech-tag">Ethereum</span>
+                            <span class="tech-tag">Web3.js</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">IPFS</span>
+                            <span class="tech-tag">Truffle</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <button class="project-btn">View Details</button>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Real-Time Chat Application</h3>
+                        <div class="project-icons">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-description">
+                            Full-stack real-time messaging application with end-to-end encryption, 
+                            file sharing capabilities, and video calling features. Supports group 
+                            chats and presence indicators.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">WebSocket</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Socket.io</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Redis</span>
+                            <span class="tech-tag">WebRTC</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <button class="project-btn">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-left">
+                    <h2 class="contact-title">LET'S CONNECT</h2>
+                    <p class="contact-subtitle">
+                        Have a project in mind? Let's discuss how we can work together to bring your ideas to life.
+                    </p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:joysonbalamurugan@gmail.com">joysonbalamurugan@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <a href="https://www.linkedin.com/in/joyson-balamurugan-245301250/" target="_blank">LinkedIn Profile</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">NAME</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">EMAIL</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">SUBJECT</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">MESSAGE</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">SEND MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Joyson Balamurugan. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/joyson-balamurugan-245301250/" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="mailto:joysonbalamurugan@gmail.com">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
